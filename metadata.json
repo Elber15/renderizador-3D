@@ -1,0 +1,6 @@
+{
+  "name": "AR Forge: AI Scene Architect",
+  "description": "An advanced AR/VR development platform that turns natural language into production-ready 3D environments. Generate seamless Unity C#, Three.js, and Babylon.js code with zero friction.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
